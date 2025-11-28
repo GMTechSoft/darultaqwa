@@ -1,0 +1,85 @@
+/* privacy-style.css - simple, mobile-friendly layout */
+@font-face {
+  font-family: 'JameelNooriNastaleeq';
+  src: url('fonts/jameel/Jameel-Noori-Nastaleeq-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root{
+  --bg: #ffffff;
+  --card: #fbfbfd;
+  --text: #111827;
+  --muted: #6b7280;
+  --accent: #0b5cff;
+  --maxwidth: 900px;
+  --radius: 10px;
+  --padding: 20px;
+  --font: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+*{box-sizing:border-box}
+html,body{
+  height:100%;
+  margin:0;
+  padding:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  direction: ltr;
+}
+
+.container{
+  max-width:var(--maxwidth);
+  margin:24px auto;
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:0 6px 18px rgba(15,23,42,0.05);
+  padding:var(--padding);
+  border:1px solid rgba(15,23,42,0.04);
+}
+
+.header{
+  text-align:center;
+  margin-bottom:8px;
+}
+
+.header h1{
+  margin:8px 0;
+  font-size:1.4rem;
+}
+
+.effective{
+  color:var(--muted);
+  font-size:0.95rem;
+}
+
+section{
+  margin:16px 0;
+}
+
+section h2{
+  margin:6px 0 8px;
+  font-size:1.05rem;
+  color:var(--accent);
+}
+
+section p, section ul{
+  margin:6px 0;
+  line-height:1.6;
+  color:var(--text);
+  font-size:0.97rem;
+}
+
+ul{
+  padding-left:18px;
+}
+
+.footer{
+  text-align:center;
+  margin-top:18px;
+  color:var(--muted);
+  font-size:0.9rem;
+}
